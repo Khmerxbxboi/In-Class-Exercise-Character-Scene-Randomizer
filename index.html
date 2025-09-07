@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bulli Sot — Space</title>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js" defer></script>
+
+
+  
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    :root { --space:#050b18; --glow:#00d9ff; --ink:#e6ecf5; }
+    * { box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: radial-gradient(1200px 800px at 50% 0%, rgba(31,79,255,.15), var(--space) 70%);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+    .wrap {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .card {
+      width: min(1100px, 96vw);
+      background: rgba(10,15,30,.9);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.6);
+      padding: 16px;
+    }
+    .title {
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(20px, 3.6vw, 36px);
+      margin: 0 0 10px 6px;
+      color: #1f4fff;
+      text-shadow: 0 0 14px rgba(31,79,255,.7);
+    }
+    #p5-holder {
+      background: linear-gradient(180deg, rgba(0,217,255,.05), rgba(31,79,255,.08));
+      border: 1px solid rgba(255,255,255,.06);
+      border-radius: 14px;
+      padding: 10px;
+      display: flex;              /* center the canvas */
+      align-items: center;
+      justify-content: center;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.5);
+    }
+    footer {
+      text-align: center;
+      color: #aeb9c6;
+      margin: 14px 0 4px 0;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <script src="sketch.js" defer></script> 
+  <div class="wrap">
+    <div class="card">
+      <h1 class="title">Space Scene </h1>
+      <div id="p5-holder"></div>
+      <footer>© Bulli Sot, Fall 2025</footer>
+      <center>
+        <audio autoplay loop controls>
+    <source src="https://www.orangefreesounds.com/wp-content/uploads/2015/05/Rocket-sound-effect.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+    </center>
+  </audio>
+    </div>
+  </div>
+</body>
+</html>
